@@ -46,8 +46,6 @@ Entrega el código completo app.py, con manejo de errores y transacciones segura
 ---
 
 ## 3. Código Devuelto por el Modelo
-```python
-# Código devuelto por el LLM
 ```
 %%writefile app.py
 
@@ -308,6 +306,8 @@ def crear_prestamo(datos: PrestamoRequest):
 
         # CERRAR CONEXIÓN
         conn.close()
+
+```
 
 ---
 
