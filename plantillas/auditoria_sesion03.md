@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 03
+# Bitácora de la Sesión 03 — Headers, Content-Type y Negociación de Contenido
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Headers, Content-Type y Negociación de Contenido  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,11 +13,22 @@
 *Reto:* Lectura y emisión manual de encabezados HTTP  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > R.- La principal dificultad fue comprender la diferencia entre Content-Type y Accept, porque ambos son encabezados HTTP, pero cumplen funciones distintas. También tuve que identificar cómo rechazar formatos no compatibles y devolver el código de estado correcto sin afectar el funcionamiento de la API.
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
+**Resultado esperado:** Tu API negociará el formato exactamente así
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -41,10 +53,15 @@ válida, debe responder 200.
 Las respuestas deben incluir Content-Type: application/json.
 Entrega el código completo de app.py, organizado y comentado,
 e indica cómo probar los cuatro casos con solicitudes HTTP.]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
+<<<<<<< HEAD
 ## 3. Código Devuelto por el Modelo
 ```python
 # %%writefile app.py
@@ -140,10 +157,31 @@ async def listar_libros(request: Request):
         content=libros,
         media_type="application/json"
     )
+=======
+- [ ] POST válido en JSON → HTTP 201
+- [ ] POST en texto plano se rechaza con 415 → HTTP 415
+- [ ] GET que pide XML se rechaza con 406 → HTTP 406
+- [ ] GET que acepta JSON responde 200 → HTTP 200
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
+>>>>>>> upstream/main
 ```
 
----
+## 4. Decisiones de diseño
 
+<<<<<<< HEAD
 ## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
 *Pruebas ejecutadas:* Pruebas con tipos de contenido no soportados (415)
 Prueba realizadas:
@@ -166,3 +204,27 @@ También consideré necesario manejar los errores de JSON inválido y los campos
 Esta actividad me permitió comprender mejor cómo funcionan los encabezados HTTP y por qué es importante validar tanto el formato de los datos enviados como el formato de la respuesta. También aprendí que no basta con que el código funcione: es necesario probarlo y verificar que cumpla con los requisitos establecidos.
 
 **Firma digital:** [Orlando Tec Ciau]
+=======
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
+
+> 
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion03.html
+
+---
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

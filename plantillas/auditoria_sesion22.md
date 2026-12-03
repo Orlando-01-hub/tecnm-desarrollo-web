@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 22
+# Bitácora de la Sesión 22 — Modelado Relacional (1:1, 1:N, N:M) con ORMs
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Modelado Relacional (1:1, 1:N, N:M) con ORMs  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,11 +13,22 @@
 *Reto:* Definición de tablas relacionales en código  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > La dificultad fue relacionar correctamente los autores con sus libros, porque cada libro debía quedar asociado a un autor mediante una llave foránea. También fue necesario comprobar que el autor existiera antes de registrar un libro.
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
+**Resultado esperado:** Tu relación autor → libros se verá así
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -46,13 +58,33 @@ La aplicación debe incluir:
 - Comprobar que el autor exista antes de registrar un libro.
 Entrega el código completo en app.py, listo para ejecutarse
 y verificarse en Google Colab.]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
-## 3. Código Devuelto por el Modelo
-```python
-# Código devuelto por el LLM
+- [ ] Se crea el autor → HTTP 201
+- [ ] Se crea el libro asociado → HTTP 201
+- [ ] El autor devuelve sus libros → HTTP 200
+- [ ] El listado de libros funciona → HTTP 200
+- [ ] La relación ORM está declarada
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
 ```
 %%writefile app.py
 from fastapi import FastAPI, Depends, HTTPException
@@ -223,6 +255,7 @@ def listar_libros(db: Session = Depends(obtener_db)):
     }
 
 
+<<<<<<< HEAD
 ---
 ## Evidencia Verificada
 
@@ -243,10 +276,15 @@ VERIFICACIÓN DEL RESULTADO · 4 casos · app.py
 ------------------------------------------------------------------------------
 
 RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
+=======
+## 4. Decisiones de diseño
+>>>>>>> upstream/main
 
-## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
-*Pruebas ejecutadas:* Pruebas de integridad referencial y cascadas
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
 
+<<<<<<< HEAD
 * [ ] Respuestas semánticas correctas (`200 OK`, `201 Created`, `400 Bad Request`, `422 Unprocessable`).
 * [ ] No existen respuestas HTTP `500 Internal Server Error` no capturadas.
 * [ ] Encabezados `Content-Type: application/json` correctamente configurados.
@@ -254,6 +292,27 @@ RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > Un caso importante fue evitar que se registraran libros con un autor que no existe. Para solucionarlo, agregué una comprobación del autor antes de guardar el libro. Cuando no se encuentra, la API responde con un error HTTP 404 en lugar de intentar registrar información incorrecta.
+=======
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion22.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [@Orlando-01-hub]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

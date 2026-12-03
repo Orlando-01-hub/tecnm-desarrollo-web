@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 25
+# Bitácora de la Sesión 25 — Consultas Complejas, Joins y Carga Ansiosa (Eager Loading)
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Consultas Complejas, Joins y Carga Ansiosa (Eager Loading)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,11 +13,22 @@
 *Reto:* Consulta SQL con INNER JOIN manual  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > La dificultad que encontré fue relacionar correctamente las tablas de autores y libros para mostrar los libros dentro de cada autor. También me costó evitar que se realizaran demasiadas consultas a la base de datos. Para solucionarlo utilicé SQLAlchemy con la carga ansiosa mediante selectinload().
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
+**Resultado esperado:** Tu consulta ansiosa se verá así
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -44,13 +56,32 @@ Requisitos:
 
 Entrega el código completo en app.py, organizado y explicado
 de forma sencilla para poder ejecutarlo en Google Colab.]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
-## 3. Código Devuelto por el Modelo
-```python
-# Código devuelto por el LLM
+- [ ] Los autores llegan con sus libros → HTTP 200
+- [ ] Un autor concreto trae sus libros → HTTP 200
+- [ ] El listado de libros sigue disponible → HTTP 200
+- [ ] Se usa carga ansiosa
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
 ```
 %%writefile app.py
 from fastapi import FastAPI, HTTPException
@@ -219,8 +250,9 @@ def listar_libros():
         return {"libros": libros}
 
 
----
+## 4. Decisiones de diseño
 
+<<<<<<< HEAD
 ## Evidencia Verificada
 
 ==============================================================================
@@ -251,6 +283,31 @@ RESULTADO: 3/3 casos correctos. ¡Resultado logrado!
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > La solución necesitaba contemplar el caso de buscar un autor que no existe. Para corregirlo agregué una validación que devuelve el código HTTP 404 Not Found cuando no se encuentra el autor. También revisé que las rutas devolvieran los datos en formato JSON y utilizaran selectinload() para evitar el problema N+1.
+=======
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
+
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion25.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [@Orlando-01-hub]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

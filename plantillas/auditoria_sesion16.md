@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 16
+# Bitácora de la Sesión 16 — OAuth2 Password Flow y Header Authorization Bearer
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** OAuth2 Password Flow y Header Authorization Bearer  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,11 +13,22 @@
 *Reto:* Extracción manual del encabezado Authorization  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > Al intentar procesar y validar el encabezado `Authorization` manualmente, me di cuenta de que es propenso a errores: hay que verificar que exista, que tenga el formato correcto (`Bearer <token>`), separar el esquema del token mismo, manejar espacios en blanco y diferenciar entre "sin encabezado" y "esquema distinto". Además, al usar un formulario en lugar de JSON para el login, tuve que adaptar cómo se envían los datos, ya que inicialmente intentaba leerlos como JSON y recibía respuestas `422 Unprocessable Entity`. OAuth2 usa `application/x-www-form-urlencoded` porque es compatible de forma nativa con navegadores y no requiere bibliotecas adicionales, pero al principio no me resultaba intuitivo.
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
+**Resultado esperado:** Tu OAuth2 Password Flow se verá así
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -28,10 +40,15 @@
 ### 2.2 Prompt Estructurado
 ```text
 [Implementa el flujo OAuth2 Password Flow en FastAPI. Crea un endpoint POST /token que reciba username y password mediante OAuth2PasswordRequestForm, valide contra usuario "ana" y contraseña "secreta", y devuelva un access_token firmado con JWT y token_type "bearer". Protege la ruta GET /api/perfil usando OAuth2PasswordBearer. Si no hay token o es inválido, responde con HTTP 401 e incluye el encabezado WWW-Authenticate: Bearer. Usa HS256 como algoritmo JWT y una clave secreta obtenida desde variables de entorno. Devuelve solo el código completo en un archivo app.py.]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
+<<<<<<< HEAD
 ## 3. Código Devuelto por el Modelo
 ```python
 # import os
@@ -101,13 +118,36 @@ def obtener_perfil(token: str = Depends(oauth2_scheme)):
         )
     return {"usuario": usuario}
 
+=======
+- [ ] El formulario de login emite token → HTTP 200
+- [ ] El token Bearer abre el perfil → HTTP 200
+- [ ] Sin token se responde 401 con WWW-Authenticate → HTTP 401
+- [ ] Un esquema distinto se rechaza → HTTP 401
+- [ ] Se usa el flujo OAuth2 de FastAPI
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
+>>>>>>> upstream/main
 ```
 
----
+## 4. Decisiones de diseño
 
-## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
-*Pruebas ejecutadas:* Pruebas de acceso no autorizado sin token (HTTP 401)
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
 
+<<<<<<< HEAD
 * [ x ] Respuestas semánticas correctas (200 OK, 401 Unauthorized)
 * [ x ] Sin errores 500 Internal Server Error
 * [ x ] Content-Type: application/json` presente en respuestas
@@ -115,6 +155,27 @@ def obtener_perfil(token: str = Depends(oauth2_scheme)):
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > La primera versión que obtuve de la IA devolvía `400 Bad Request` en lugar de `401 Unauthorized` cuando las credenciales eran incorrectas, y olvidaba incluir el encabezado `WWW-Authenticate: Bearer` en las respuestas de error. Además, en la decodificación del JWT faltaba el parámetro `algorithms=[ALGORITHM]`, lo cual representa una vulnerabilidad de seguridad. Lo corregí cambiando el código de estado a **401**, agregando el diccionario `headers={"WWW-Authenticate": "Bearer"}` en cada excepción HTTPException, y asegurando que `algorithms=[ALGORITHM]` estuviera presente en la llamada a `jwt.decode()`.
+=======
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion16.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [Orlando Tec Ciau]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

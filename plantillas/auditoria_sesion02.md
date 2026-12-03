@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 02
+# Bitácora de la Sesión 02 — Gestión en GitHub Web y Métodos HTTP (GET, POST, PUT, DELETE)
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Gestión en GitHub Web y Métodos HTTP (GET, POST, PUT, DELETE)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,11 +13,22 @@
 *Reto:* Enrutamiento manual por verbo HTTP  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > R.- La principal dificultad fue identificar correctamente el método HTTP que llegaba a la aplicación y validar los datos que enviaba el usuario. Al hacerlo manualmente, es necesario comprobar que los campos estén completos, que tengan el tipo de dato correcto y que no existan errores en la petición. También hay que cuidar que cada método HTTP realice la operación que le corresponde. Esto puede provocar errores si no se organiza bien el código.
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
+**Resultado esperado:** Tu CRUD de libros responderá exactamente así
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -174,20 +186,45 @@ También revisé la idempotencia de las operaciones: repetir un PUT con los mism
 ---
 
 **Firma digital:** Usuario de GitHub: `escribe aquí tu usuario real de GitHub`]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
-## 3. Código Devuelto por el Modelo
-```python
-# Código devuelto por el LLM
+- [ ] La colección inicia vacía → HTTP 200
+- [ ] POST crea el libro con id 1 → HTTP 201
+- [ ] GET lista el libro creado → HTTP 200
+- [ ] GET por id encuentra el libro → HTTP 200
+- [ ] PUT reemplaza el libro → HTTP 200
+- [ ] DELETE elimina el libro → HTTP 204
+- [ ] El libro eliminado ya no existe → HTTP 404
+- [ ] PATCH no está implementado: 405, no 404 → HTTP 405
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
 ```
 
----
+## 4. Decisiones de diseño
 
-## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
-*Pruebas ejecutadas:* Pruebas de métodos no permitidos (HTTP 405)
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
 
+<<<<<<< HEAD
 * [X ] Respuestas semánticas correctas (`200 OK`, `201 Created`, `400 Bad Request`, `422 Unprocessable`).
 * [ X] No existen respuestas HTTP `500 Internal Server Error` no capturadas.
 * [X ] Encabezados `Content-Type: application/json` correctamente configurados.
@@ -195,6 +232,27 @@ También revisé la idempotencia de las operaciones: repetir un PUT con los mism
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > R.- Durante la revisión del código, identifiqué que era necesario comprobar el comportamiento de los métodos HTTP no permitidos y validar correctamente los datos de entrada. Para corregir estos puntos, utilicé modelos Pydantic con restricciones para el nombre y el precio, además de respuestas 404 cuando un producto no existe. FastAPI permite responder automáticamente con 405 cuando se intenta utilizar un método HTTP que no está habilitado para una ruta.
+=======
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion02.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [Orlando Tec Ciau]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

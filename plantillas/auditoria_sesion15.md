@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 15
+# Bitácora de la Sesión 15 — Autenticación Stateless con JSON Web Tokens (JWT)
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Autenticación Stateless con JSON Web Tokens (JWT)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,11 +13,22 @@
 *Reto:* Codificación Base64Url y firma HMAC-SHA256  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > Al principio tuve dificultad para entender cómo se genera y valida un token JWT, especialmente porque contiene información codificada y una firma de seguridad. También fue complicado comprobar manualmente que el token fuera correcto y que el servidor rechazara uno alterado o sin autorización. Con la práctica comprendí que el servidor utiliza una clave secreta para verificar la firma y que el token también puede tener una fecha de expiración.
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
+**Resultado esperado:** Tu flujo JWT se verá así
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -36,10 +48,15 @@ Si el token es inválido, alterado, expirado o no se proporciona, responder con 
 Utilizar una variable de entorno para almacenar la clave secreta.
 Utilizar modelos Pydantic para validar los datos de entrada y salida.
 Evitar errores HTTP 500 no controlados.]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
+<<<<<<< HEAD
 ## 3. Código Devuelto por el Modelo
 ```python
 # %%writefile app.py
@@ -208,13 +225,36 @@ def obtener_perfil(
     return {
         "usuario": usuario
     }
+=======
+- [ ] El login emite un token → HTTP 200
+- [ ] El token válido abre el perfil → HTTP 200
+- [ ] Un token alterado es rechazado → HTTP 401
+- [ ] Sin token no hay acceso → HTTP 401
+- [ ] Se usa una librería JWT
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
+>>>>>>> upstream/main
 ```
 
----
+## 4. Decisiones de diseño
 
-## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
-*Pruebas ejecutadas:* Pruebas con tokens alterados o firma inválida
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
 
+<<<<<<< HEAD
 * [ x ] Respuestas semánticas correctas (`200 OK`, `201 Created`, `400 Bad Request`, `422 Unprocessable`).
 * [ x ] No existen respuestas HTTP `500 Internal Server Error` no capturadas.
 * [ x ] Encabezados `Content-Type: application/json` correctamente configurados.
@@ -222,6 +262,27 @@ def obtener_perfil(
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > Una de las fallas importantes que debía controlar era que la API no aceptara tokens alterados, inválidos o sin proporcionar. Para corregirlo, agregué la validación del encabezado Authorization con formato Bearer y la verificación del token mediante la clave secreta. También se controla la expiración del JWT y se devuelve el código HTTP 401 cuando el token no es válido o no está presente. De esta manera se evita que la aplicación acepte accesos no autorizados o genere errores 500 por estas situaciones.
+=======
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion15.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [Orlando Tec Ciau]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

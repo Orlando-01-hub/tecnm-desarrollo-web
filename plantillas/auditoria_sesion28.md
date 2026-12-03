@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 28
+# Bitácora de la Sesión 28 — Blindaje Web: Cross-Origin Resource Sharing (CORS)
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Blindaje Web: Cross-Origin Resource Sharing (CORS)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,11 +13,22 @@
 *Reto:* Encabezados manuales Access-Control-Allow-Origin  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > La principal dificultad fue configurar manualmente los encabezados Access-Control-Allow-Origin y controlar qué dominios podían acceder a la API. También fue complicado comprender cómo funcionaba la petición OPTIONS (preflight), ya que el navegador verifica los permisos antes de realizar ciertas solicitudes. Por eso utilicé CORSMiddleware para administrar los permisos de forma segura.
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
+**Resultado esperado:** Tu CORS se verá así
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -43,10 +55,15 @@ Requisitos técnicos:
 9. Organizar el código de manera clara y modular.
 
 Entrega el código completo en app.py y explica brevemente la configuración del middleware.]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
+<<<<<<< HEAD
 ## 3. Código Devuelto por el Modelo
 ```%%writefile app.py
 from fastapi import FastAPI
@@ -73,6 +90,26 @@ app.add_middleware(
 async def obtener_libros():
     return {"libros": []}
 
+=======
+- [ ] El origen autorizado recibe permiso → HTTP 200
+- [ ] El preflight autoriza el método → HTTP 200
+- [ ] Un origen desconocido no recibe permiso → HTTP 200
+- [ ] Se usa el middleware CORS
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
+>>>>>>> upstream/main
 ```
 ## Evidencia Verificada
 
@@ -92,11 +129,13 @@ VERIFICACIÓN DEL RESULTADO · 3 casos · app.py
 
 RESULTADO: 3/3 casos correctos. ¡Resultado logrado!
 
----
+## 4. Decisiones de diseño
 
-## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
-*Pruebas ejecutadas:* Pruebas de peticiones pre-flight OPTIONS entre dominios
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
 
+<<<<<<< HEAD
 * [ ] Respuestas semánticas correctas (`200 OK`, `201 Created`, `400 Bad Request`, `422 Unprocessable`).
 * [ ] No existen respuestas HTTP `500 Internal Server Error` no capturadas.
 * [ ] Encabezados `Content-Type: application/json` correctamente configurados.
@@ -104,6 +143,27 @@ RESULTADO: 3/3 casos correctos. ¡Resultado logrado!
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > Durante la verificación comprendí que una respuesta HTTP 200 no significa que todos los dominios tengan permiso para acceder a la API. La falla principal que debía evitar era autorizar orígenes desconocidos. Lo corregí configurando CORSMiddleware con una lista blanca que permite únicamente https://app.ejemplo.com y verificando que los sitios no autorizados no recibieran el encabezado access-control-allow-origin.
+=======
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion28.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [@Orlando-01-hub]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

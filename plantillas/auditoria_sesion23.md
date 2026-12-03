@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 23
+# Bitácora de la Sesión 23 — Operaciones CRUD Transaccionales y Async Sessions
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Operaciones CRUD Transaccionales y Async Sessions  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,11 +13,22 @@
 *Reto:* Operaciones de inserción y consulta manual  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > Al realizar las operaciones manualmente encontré dificultades para validar los datos ingresados, controlar los identificadores de los libros y mantener la información organizada. También fue necesario verificar que las consultas y modificaciones se realizaran correctamente. Esto podía provocar errores al guardar o actualizar registros en la base de datos.
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
+**Resultado esperado:** Tu CRUD asíncrono se verá así
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -43,10 +55,15 @@ La aplicación debe incluir:
 - Crear la tabla al iniciar la aplicación.
 
 Entrega el código completo en app.py y verifica que cumpla el contrato HTTP.]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
+<<<<<<< HEAD
 ## 3. Código Devuelto por el Modelo
 ```python
 # %%writefile app.py
@@ -303,6 +320,28 @@ async def eliminar_libro(
 
     return Response(status_code=status.HTTP_204_NO_CONTENT)
 
+=======
+- [ ] Crear un libro → HTTP 201
+- [ ] Listar los libros → HTTP 200
+- [ ] Actualizar el libro → HTTP 200
+- [ ] Eliminar el libro → HTTP 204
+- [ ] El libro eliminado ya no existe → HTTP 404
+- [ ] La persistencia es asíncrona
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
+>>>>>>> upstream/main
 ```
 ## Evidencia Verificada
 
@@ -326,11 +365,13 @@ VERIFICACIÓN DEL RESULTADO · 5 casos · app.py
 
 RESULTADO: 5/5 casos correctos. ¡Resultado logrado!
 
----
+## 4. Decisiones de diseño
 
-## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
-*Pruebas ejecutadas:* Pruebas de inserción doble y manejo de llaves únicas
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
 
+<<<<<<< HEAD
 * [ x  ] Respuestas semánticas correctas (`200 OK`, `201 Created`, `400 Bad Request`, `422 Unprocessable`).
 * [ ] No existen respuestas HTTP `500 Internal Server Error` no capturadas.
 * [ x ] Encabezados `Content-Type: application/json` correctamente configurados.
@@ -338,6 +379,27 @@ RESULTADO: 5/5 casos correctos. ¡Resultado logrado!
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > Durante la revisión del código identifiqué que la IA implementó correctamente las operaciones CRUD y el manejo básico de transacciones mediante commit() y rollback(). Sin embargo, faltó contemplar explícitamente las restricciones de valores únicos y el manejo de registros duplicados. También es necesario verificar que los errores de integridad de la base de datos se traduzcan en respuestas HTTP adecuadas y no en errores 500.
+=======
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion23.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [@Orlando-01-hub]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

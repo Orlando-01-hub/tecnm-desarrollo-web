@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 05
+# Bitácora de la Sesión 05 — Pydantic v2 / DTOs en PHP y Tipado Estático
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Pydantic v2 / DTOs en PHP y Tipado Estático  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -13,9 +14,22 @@
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > R.- La principal dificultad fue validar que los datos recibidos fueran del tipo correcto, ya que un usuario puede enviar información incorrecta o campos que no están definidos. También fue necesario controlar que los datos se guardaran correctamente y que el servidor respondiera con el código HTTP adecuado. Con Pydantic fue más sencillo realizar estas validaciones.
 ---
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+---
 
+## 1. Resultado al que llegué
+
+**Resultado esperado:** Tu DTO aceptará y rechazará exactamente esto
+>>>>>>> upstream/main
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -47,10 +61,15 @@ El listado debe devolver un objeto JSON con la propiedad
 Output:
 Entrega el código completo y funcional de app.py,
 con modelos Pydantic v2, rutas y validaciones.]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
+<<<<<<< HEAD
 ## 3. Código Devuelto por el Modelo
 ```python
 # %%writefile app.py
@@ -114,13 +133,36 @@ async def listar_libros():
     return {
         "libros": libros
     }
+=======
+- [ ] Un libro válido se crea con 201 → HTTP 201
+- [ ] La cadena numérica se convierte a entero → HTTP 201
+- [ ] Un año no numérico produce 422 → HTTP 422
+- [ ] Un campo extra produce 422 → HTTP 422
+- [ ] El listado devuelve los libros creados → HTTP 200
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
+>>>>>>> upstream/main
 ```
 
----
+## 4. Decisiones de diseño
 
-## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
-*Pruebas ejecutadas:* Pruebas de tipos incompatibles y coerción
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
 
+<<<<<<< HEAD
 * [ X ] Respuestas semánticas correctas: HTTP 200, 201 y 422.
 * [ X ] Se rechazaron los años no numéricos.
 * [ X ] Se permitió convertir la cadena numérica "1963" a entero.
@@ -131,6 +173,27 @@ async def listar_libros():
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > R.- Durante la verificación detecté que el listado de libros devolvía directamente una lista, cuando el contrato esperaba un objeto JSON con la propiedad "libros". Corregí el endpoint GET para que devolviera la estructura solicitada. También comprobé que los datos incorrectos y los campos adicionales fueran rechazados con HTTP 422.
+=======
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion05.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [Orlando Tec Ciau]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

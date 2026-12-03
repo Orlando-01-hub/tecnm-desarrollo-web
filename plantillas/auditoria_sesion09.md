@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 09
+# Bitácora de la Sesión 09 — Middleware Web, Intercepción y Logging de Transacciones
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Middleware Web, Intercepción y Logging de Transacciones  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,11 +13,22 @@
 *Reto:* Middleware manual de tiempo de respuesta (X-Process-Time)  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > Tuve dificultad para medir el tiempo de cada petición y agregar los encabezados sin repetir código en cada endpoint. También necesitaba asegurarme de que funcionara cuando una ruta no existiera.
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
+**Resultado esperado:** Todas tus respuestas llevarán estas cabeceras
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -36,10 +48,15 @@ Si no lo envía, genera uno automáticamente.
 
 Debe funcionar en todas las respuestas, incluyendo
 los errores 404. Entrega el código completo y explicado.]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
+<<<<<<< HEAD
 ## 3. Código Devuelto por el Modelo
 ```python
 # %%writefile app.py
@@ -81,13 +98,34 @@ async def registrar_peticion(request: Request, call_next):
 async def listar_libros():
     return {"libros": []}
 
+=======
+- [ ] Una respuesta correcta trae tiempo y traza → HTTP 200
+- [ ] El X-Request-ID del cliente se conserva → HTTP 200
+- [ ] El middleware también cubre los 404 → HTTP 404
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
+>>>>>>> upstream/main
 ```
 
----
+## 4. Decisiones de diseño
 
-## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
-*Pruebas ejecutadas:* Pruebas de inyección de encabezados de rastreo
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
 
+<<<<<<< HEAD
 * [ x ] Respuesta HTTP 200 con los encabezados de tiempo y rastreo.
 * [ x ] Conservación del identificador enviado por el cliente.
 * [ x ] Middleware funcionando también en respuestas 404.
@@ -95,6 +133,27 @@ async def listar_libros():
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > Inicialmente debía comprobar que el middleware también funcionara en las respuestas 404. Lo solucioné colocando el procesamiento de las peticiones en un middleware global para que los encabezados se agregaran automáticamente a todas las respuestas.
+=======
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion09.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [Orlando Tec Ciau]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

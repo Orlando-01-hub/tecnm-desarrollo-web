@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 08
+# Bitácora de la Sesión 08 — Respuestas Semánticas y Excepciones HTTP Personalizadas
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Respuestas Semánticas y Excepciones HTTP Personalizadas  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,21 +13,23 @@
 *Reto:* Lanzamiento manual de excepciones estructuradas  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 > Tuve dificultad para controlar los errores de validación y responder con códigos HTTP correctos. También me costó identificar por qué un libro válido respondía 422 cuando faltaban algunos campos.
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
-### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
-| Elemento C-R-E-O | Definición Técnica |
-| :--- | :--- |
-| **Contexto (C)** | FastAPI 0.110+ (Python 3.10+) o PHP 8.2 con servidor embebido |
-| **Rol (R)** | Arquitecto de software senior especialista en APIs RESTful y Seguridad Web |
-| **Especificación (E)** | Manejador global de HTTPException y JSON response |
-| **Output (O)** | Solo código modular, esquemas Pydantic/DTO y códigos HTTP semánticos |
+**Resultado esperado:** Tus errores se verán exactamente así
 
-### 2.2 Prompt Estructurado
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
 ```text
+<<<<<<< HEAD
 [Actúa como desarrollador experto en Python y FastAPI.
 Ayúdame a corregir una API de biblioteca que permita
 consultar y registrar libros.
@@ -43,10 +46,14 @@ Los campos precio y disponible deben tener valores
 predeterminados si no se envían.
 
 Entrega el código completo, modular y funcional.]
+=======
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
+<<<<<<< HEAD
 ## 3. Código Devuelto por el Modelo
 ```python
 # %%writefile app.py
@@ -141,19 +148,62 @@ async def crear_libro(libro: LibroEntrada):
     siguiente_id += 1
 
     return nuevo_libro
+=======
+- [ ] Un libro existente responde 200 → HTTP 200
+- [ ] Un libro inexistente responde 404 con sobre de error → HTTP 404
+- [ ] Los datos inválidos responden 422 con sobre de error → HTTP 422
+- [ ] Un libro válido sigue respondiendo 201 → HTTP 201
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
+>>>>>>> upstream/main
 ```
 
----
+## 4. Decisiones de diseño
 
-## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
-*Pruebas ejecutadas:* Pruebas de captura de errores sin crashing (HTTP 500)
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
 
+<<<<<<< HEAD
 * [ x ] [x] Respuestas correctas: 200, 201, 404 y 422.
 * [ x ] No existen errores HTTP 500 en los cuatro casos probados.
 * [ x ] Respuestas JSON correctamente configuradas.
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > La IA inicialmente no consideró que algunos campos podían faltar al registrar un libro. Esto provocaba un error 422. Lo corregí colocando valores predeterminados en precio y disponible para que el registro funcionara correctamente.
+=======
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion08.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [Orlando Tec Ciau]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main

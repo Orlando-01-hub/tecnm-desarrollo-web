@@ -1,7 +1,8 @@
-# Bitácora de Requerimientos y Auditoría IA — Sesión 07
+# Bitácora de la Sesión 07 — Especificación OpenAPI (Swagger) y ReDoc
+
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Tema:** Especificación OpenAPI (Swagger) y ReDoc  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
+<<<<<<< HEAD
 **Estudiante:** [Orlando Tec Ciau]  
 **Matrícula:** [23531101]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
@@ -12,11 +13,22 @@
 *Reto:* Anotación manual de metadata de endpoints  
 *Describe qué dificultad encontraste al procesar la petición HTTP o validar campos a mano:*
 >La dificultad que encontré fue organizar la información de los endpoints y documentar correctamente las rutas de la API. También tuve problemas para hacer que las respuestas del servidor coincidieran con la estructura que esperaba la documentación. 
+=======
+**Estudiante:** [Nombre completo]  
+**Matrícula:** [Número de control]  
+**Track:** [Python/FastAPI | PHP 8+]  
+**Fecha:** [DD/MM/AAAA]
 
 ---
 
-## 2. Fase 2: El Científico (Ingeniería de Requerimientos C-R-E-O)
+## 1. Resultado al que llegué
+>>>>>>> upstream/main
 
+**Resultado esperado:** Tu contrato OpenAPI se verá así
+
+> Pega aquí la salida de la celda de verificación (los casos en verde) o describe exactamente qué obtuviste.
+
+<<<<<<< HEAD
 ### 2.1 Matriz de Especificación Formal (Contrato OpenAPI / DTO)
 | Elemento C-R-E-O | Definición Técnica |
 | :--- | :--- |
@@ -60,10 +72,15 @@ Output:
 Entregar el código completo de app.py, funcional,
 organizado y con documentación automática Swagger
 y ReDoc.]
+=======
+```text
+[Pega aquí la salida de la verificación]
+>>>>>>> upstream/main
 ```
 
----
+## 2. Criterios de aceptación
 
+<<<<<<< HEAD
 ## 3. Código Devuelto por el Modelo
 ```python
 # 
@@ -129,13 +146,35 @@ def crear_libro(libro: LibroCreate):
 
     return nuevo_libro
 
+=======
+- [ ] OpenAPI responde con metadatos → HTTP 200
+- [ ] Swagger UI está disponible → HTTP 200
+- [ ] ReDoc está disponible → HTTP 200
+- [ ] El endpoint documentado responde → HTTP 200
+
+## 3. Mi contrato C-R-E-O
+
+| Elemento | Definición |
+| :--- | :--- |
+| **Contexto** | [Framework, versión, entorno] |
+| **Rol** | [Papel técnico que asumió la IA] |
+| **Especificación** | [Rutas, entradas, salidas, validaciones y códigos HTTP] |
+| **Output** | [Formato exacto solicitado] |
+
+### Prompt que utilicé
+
+```text
+[Pega aquí tu prompt]
+>>>>>>> upstream/main
 ```
 
----
+## 4. Decisiones de diseño
 
-## 4. Fase 3: El Auditor (Resultados del Test Harness HTTP)
-*Pruebas ejecutadas:* Verificación de renderizado de interfaz Swagger UI
+- ¿Qué estructura elegiste y por qué?
+- ¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?
+- ¿Qué cambiarías si mañana otro equipo consumiera tu API?
 
+<<<<<<< HEAD
 * [ x ] OpenAPI respondió correctamente con HTTP 200.
 * [ x ] Swagger UI estuvo disponible con HTTP 200.
 * [ x ] ReDoc estuvo disponible con HTTP 200.
@@ -145,6 +184,27 @@ def crear_libro(libro: LibroCreate):
 ### Reporte Crítico
 *¿Qué código de estado HTTP o falla de seguridad omitió la IA y cómo lo corregiste?*
 > El principal error fue que el endpoint GET devolvía una lista directamente y no un objeto JSON con la propiedad libros. También tenía dos libros de ejemplo cuando el verificador esperaba una lista vacía. Lo corregí creando el modelo LibrosResponse y dejando la lista inicial vacía. Así conseguí que las cuatro pruebas fueran aprobadas.
+=======
+> 
+>>>>>>> upstream/main
+
+## 5. Errores, hallazgos y correcciones
+
+- ¿Qué caso de la verificación falló primero?
+- ¿Qué aprendiste al corregirlo?
+- ¿Qué harías distinto la próxima vez?
+
+> 
+
+## 6. Evidencia
+
+- **Commit:** [enlace al commit]
+- **Cuaderno ejecutado:** [enlace al cuaderno en tu fork]
+- **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion07.html
 
 ---
+<<<<<<< HEAD
 **Firma digital:** [Orlando Tec Ciau]
+=======
+**Firma digital:** [Usuario de GitHub]
+>>>>>>> upstream/main
