@@ -1,7 +1,8 @@
 # Decisiones del proyecto
 
-**Equipo:** [Nombre 1] y [Nombre 2]  
-**Dominio:** [Tablero → Tarea | Espacio → Reserva | Categoría → Gasto]
+**Equipo:** [Orlando]  [Amanda]  [Eunice] 
+
+**Dominio:** [Categoría → Gasto]
 
 > Una página por hito. No es un diario: es el registro de las decisiones que explican **por qué** el proyecto es como es.
 
@@ -9,14 +10,14 @@
 
 ## Hito 1 · Contrato y mock
 
-**Fecha:** [DD/MM/AAAA]  
+**Fecha:** [03/12/2026]  
 **Tag:** `v0.1-hito1`
 
-- **Qué construí:** [resumen de 3 líneas]
-- **Decisión de diseño:** [por ejemplo, separar DTO de entrada y salida]
-- **Alternativa descartada:** [qué otra opción consideré y por qué no]
-- **Trade-off aceptado:** [qué sacrifiqué]
-- **Qué falta para el Hito 2:** [lista breve]
+- **Qué construí:** [Una API RESTful con FastAPI que gestiona dos entidades relacionadas: Categoría y Gasto, con validaciones Pydantic, almacenamiento en memoria, documentación OpenAPI y 8 pruebas automatizadas.]
+- **Decisión de diseño:** [Separé los modelos en entrada y salida usando DTOs de Pydantic para validar datos antes de que lleguen a la lógica de negocio. Usé almacenamiento en memoria simple para mantener el enfoque en el contrato de la API.]
+- **Alternativa descartada:** [No usé una base de datos real ni archivos JSON porque el Hito 1 pide concentrarse en el contrato y las validaciones, no en persistencia. Hubiera agregado complejidad innecesaria en esta etapa.o]
+- **Trade-off aceptado:** [Los datos se pierden al reiniciar el servidor a cambio de mantener el código simple, rápido de implementar y sin dependencias externas. Se solucionará en el Hito 3 con una base de datos.]
+- **Qué falta para el Hito 2:** [Sistema de autenticación con usuarios reales, separación del código en capas de aplicación, y manejo de permisos por usuario.e]
 
 ---
 
