@@ -85,7 +85,7 @@ correctos con HTTP 204. Dame el código completo de app.py.]
 ## 6. Evidencia
 
 - **Commit:** [https://github.com/Orlando-01-hub/tecnm-desarrollo-web/blob/main/auditorias/Copia_de_sesion29_laboratorio.ipynb]
-- **Cuaderno ejecutado:** [[enlace al cuaderno en tu fork](https://github.com/Orlando-01-hub/tecnm-desarrollo-web/blob/main/plantillas/auditoria_sesion29.md)]
+- **Cuaderno ejecutado:** [https://github.com/Orlando-01-hub/tecnm-desarrollo-web/blob/main/auditorias/auditorias_sesion29.md]
 - **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion29.html
 
 ---
