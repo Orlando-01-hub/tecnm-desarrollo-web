@@ -3,7 +3,7 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
 **Estudiante:** Orlando Tec Ciau  
-**Matrícula:** [Completar con número de control]  
+**Matrícula:** 23531101  
 **Track:** Python / FastAPI  
 **Fecha:** 04/12/2026
 
@@ -11,16 +11,20 @@
 
 ## 1. Resultado al que llegué
 
-**Resultado obtenido:** 5/5 casos correctos en la verificación final.
+**Resultado obtenido:** La verificación final de mi API fue satisfactoria: los cinco casos HTTP pasaron correctamente. También se reportó que existe persistencia real y que CORS está configurado.
+
+Salida obtenida en el cuaderno:
 
 ```text
+==============================================================================
 VERIFICACIÓN DEL RESULTADO · 5 casos · app.py
+==============================================================================
 ✅ 01. Crear un libro persistente
 ✅ 02. Listar los libros persistidos
 ✅ 03. La búsqueda resiste inyección
 ✅ 04. CORS autoriza el origen permitido
 ✅ 05. El healthcheck responde
-
+------------------------------------------------------------------------------
 RESULTADO: 5/5 casos correctos. ¡Resultado logrado!
 
 ✅ Hay persistencia real
@@ -41,44 +45,47 @@ RESULTADO: 5/5 casos correctos. ¡Resultado logrado!
 
 | Elemento | Definición |
 | :--- | :--- |
-| **Contexto** | Proyecto de Desarrollo de Aplicaciones Web DAB-2201, implementado con Python y FastAPI. Se utiliza SQLite para guardar los libros de forma persistente y se verifica mediante pruebas HTTP. |
-| **Rol** | Actuar como desarrollador backend y auditor técnico, proponiendo una API funcional, segura y comprobable, sin sustituir la revisión del estudiante. |
-| **Especificación** | Crear `POST /api/libros` (201), listar con `GET /api/libros` (200), buscar mediante `GET /api/libros/buscar?titulo=...` con consultas parametrizadas, permitir el origen CORS `https://app.ejemplo.com` y responder en `GET /health` con `{"status":"ok"}` (200). Los datos deben persistir en SQLite y la búsqueda debe resistir entradas de inyección SQL. |
-| **Output** | Entregar el archivo completo `app.py`, instrucciones para ejecutar y verificar, y una bitácora en Markdown con resultados, decisiones y evidencias. |
+| **Contexto** | Proyecto académico de Desarrollo de Aplicaciones Web, desarrollado con Python y FastAPI. La API administra libros y utiliza una base de datos SQLite para conservar los registros. |
+| **Rol** | La IA actuó como asistente técnico para orientar la implementación, revisar errores y ayudar a comprobar que la API cumpliera el contrato solicitado. |
+| **Especificación** | Implementar las rutas para crear y listar libros, buscar por título de forma segura, permitir el origen autorizado mediante CORS y responder en `/health`. Respetar los códigos HTTP esperados y comprobar la persistencia. |
+| **Output** | Código Python para la API y una salida de verificación donde se muestran los cinco casos aprobados. |
 
-### Prompt que utilicé
+### Prompt de trabajo
 
 ```text
-Actúa como desarrollador backend experto en Python y FastAPI. Ayúdame a implementar el Hito 3 con persistencia real en SQLite, endpoints para crear y listar libros, búsqueda segura mediante consultas parametrizadas, CORS permitido únicamente para https://app.ejemplo.com y un endpoint GET /health que responda {"status":"ok"}. Respeta los códigos HTTP del contrato y entrega el archivo app.py completo. Después revisa el resultado con los cinco casos de verificación y explica cualquier corrección necesaria.
+Actúa como asistente técnico para mi práctica de Desarrollo de Aplicaciones Web con Python y FastAPI. Ayúdame a implementar y revisar una API de libros con persistencia en SQLite. Debe permitir crear libros, listarlos y buscarlos por título de forma segura contra inyección SQL; configurar CORS para el origen https://app.ejemplo.com y agregar el endpoint /health que responda {"status":"ok"}. Respeta los códigos HTTP del contrato y ayúdame a ejecutar las pruebas para comprobar cada requisito. Explica los cambios paso a paso y no des por aprobado algo que no haya sido verificado.
 ```
 
 ## 4. Decisiones de diseño
 
 - **¿Qué estructura elegiste y por qué?**  
-  Elegí mantener la API organizada en un archivo principal `app.py` para esta práctica y utilizar SQLite como almacenamiento persistente. Así puedo ejecutar y verificar el servicio de manera sencilla, conservando los datos fuera de la memoria del programa.
+  Elegí Python con FastAPI y SQLite porque permiten construir una API sencilla, probar sus rutas mediante HTTP y conservar los libros en una base de datos local. Esta estructura es adecuada para demostrar la persistencia de la información en la práctica.
 
 - **¿Qué validaste en el borde de la API y qué dejaste a la lógica de negocio?**  
-  En las rutas validé los datos recibidos y los parámetros de búsqueda, además de responder con los códigos HTTP establecidos. En la lógica de acceso a datos dejé las operaciones de consulta y escritura en SQLite, utilizando parámetros para evitar que el texto recibido se interprete como instrucciones SQL.
+  En las rutas de la API comprobé las solicitudes, los parámetros de búsqueda y las respuestas HTTP. La operación de crear, consultar y buscar libros corresponde a la lógica de la aplicación y al acceso a los datos. Para la búsqueda se verificó que una entrada maliciosa no provocara una inyección.
 
 - **¿Qué cambiarías si mañana otro equipo consumiera tu API?**  
-  Documentaría con mayor detalle los esquemas de entrada y salida, los errores posibles y los ejemplos de uso. También agregaría pruebas automatizadas y una configuración de CORS por ambientes para facilitar la integración sin abrir el acceso innecesariamente.
+  Documentaría mejor cada endpoint, sus parámetros y ejemplos de respuesta; también agregaría pruebas automatizadas y mensajes de error uniformes para facilitar la integración con otros sistemas.
 
 ## 5. Errores, hallazgos y correcciones
 
 - **¿Qué caso de la verificación falló primero?**  
-  En la verificación final no quedó ningún caso fallido: los cinco casos terminaron correctamente. Por eso no atribuyo un fallo específico a esta ejecución.
+  En la evidencia final que conservo no aparece un caso fallido: los cinco casos se muestran en verde. Por eso no puedo afirmar cuál falló primero en una ejecución anterior.
 
 - **¿Qué aprendiste al corregirlo?**  
-  Aprendí que no basta con que la API responda; también se debe comprobar que los datos permanezcan guardados, que las búsquedas sean seguras y que los encabezados CORS sean correctos. La verificación automática permite revisar el contrato completo.
+  Aprendí que no basta con que la API responda; también hay que comprobar que los datos se conserven, que la búsqueda sea segura y que CORS permita únicamente el origen esperado.
 
 - **¿Qué harías distinto la próxima vez?**  
-  Probaría cada endpoint desde el inicio y después volvería a ejecutar todos los casos al integrar un cambio. También revisaría la persistencia después de reiniciar la aplicación para confirmar que los datos no dependan de la memoria.
+  Ejecutaría las pruebas desde el inicio, una por una, y guardaría también las salidas de los errores intermedios para documentar qué problema apareció y cómo lo solucioné.
 
 ## 6. Evidencia
 
-- **Commit:** [Agregar el enlace al commit que incluya app.py, el cuaderno ejecutado y esta bitácora]
-- **Cuaderno ejecutado:** https://github.com/Orlando-01-hub/tecnm-desarrollo-web/blob/main/laboratorios/sesion30/sesion30_laboratorio.ipynb
+- **Commit de esta bitácora:** [Se agregará el enlace del commit después de publicar esta actualización.]
+- **Cuaderno de la Sesión 30:** https://github.com/Orlando-01-hub/tecnm-desarrollo-web/blob/main/laboratorios/sesion30/sesion30_laboratorio.ipynb
 - **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion30.html
+- **Bitácora completada:** https://github.com/Orlando-01-hub/tecnm-desarrollo-web/blob/main/plantillas/auditoria_sesion30.md
+
+**Nota sobre la evidencia:** La salida compartida demuestra los cinco casos aprobados, la persistencia y CORS. Para acreditar por separado el uso de ORM y las migraciones, se deben adjuntar las evidencias concretas de esas herramientas si fueron implementadas en el proyecto.
 
 ---
 **Firma digital:** Orlando-01-hub
