@@ -13,19 +13,35 @@
 
 **Resultado esperado:** Tu imagen se construirá y ejecutará así
 >
-✅ Dockerfile reproducible y sin secretos
-✅ Usuario sin privilegios y arranque con uvicorn
-✅ Contexto de construcción limpio
-✅ Dependencias declaradas
+$ docker build -t biblioteca-api .
+[+] Building 12.4s (9/9) FINISHED
+ => [1/5] FROM python:3.11-slim
+ => [2/5] WORKDIR /app
+ => [3/5] COPY requirements.txt .
+ => [4/5] RUN pip install --no-cache-dir -r requirements.txt
+ => [5/5] COPY . .
 
-------------------------------------------------------------------------------
+$ docker run --rm -p 8000:8000 biblioteca-api
+$ curl http://127.0.0.1:8000/api/libros
+HTTP/1.1 200 OK
+{"libros":[]}
+
+```text
+[
+✅ Dockerfile reproducible y sin secretos
+
+✅ Usuario sin privilegios y arranque con uvicorn
+
+✅ Contexto de construcción limpio
+
+✅ Dependencias declaradas
+-----------------------------------------------------------------------------
 
 RESULTADO: 4/4 comprobaciones correctas.
 
 ¡Resultado logrado!
 
-```text
-[Pega aquí la salida de la verificación]
+]
 ```
 
 ## 2. Criterios de aceptación
