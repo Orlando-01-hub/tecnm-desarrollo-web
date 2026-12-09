@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Hito 2: API con Inyección de Dependencias, Auth JWT y RBAC  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -280,4 +280,4 @@ RESULTADO: 7/7 casos correctos. ¡Resultado logrado!
 > Durante las pruebas comprobé que era importante diferenciar entre los errores de autenticación y autorización. El código debía responder con 401 cuando un usuario no tenía un token válido y con 403 cuando tenía un token correcto, pero no contaba con permisos de administrador
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
