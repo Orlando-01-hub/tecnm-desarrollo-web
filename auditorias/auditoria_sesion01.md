@@ -2,8 +2,8 @@
 
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)
 **Docente:** MCC. Ivan Marquez Larios (`ijmarquezl`)
-**Estudiante:** Amanda Ideth Serrato Carmano
-**Matricula:** 23531056 (dato anotado en la bitacora de la sesion 08; verificar)
+**Estudiante:** Orlando Tec Ciau
+**Matricula:** 23531101
 **Track:** Python / FastAPI
 **Fecha de esta revision de evidencia:** 04/12/2026. La fecha original de la sesion no esta registrada en el cuaderno guardado.
 
@@ -59,4 +59,4 @@ Estas decisiones se derivan del contrato del cuaderno. Amanda debe confirmar que
 - Cuaderno: `laboratorios/sesion01/sesion01_laboratorio.ipynb`.
 - Verificador: `laboratorios/verificar.py`.
 - Bitacora registrada: `auditorias/auditoria_sesion01.md`.
-- **Firma digital de Amanda:** pendiente de su confirmacion.
+- **Firma digital:** Orlando-01-hub
