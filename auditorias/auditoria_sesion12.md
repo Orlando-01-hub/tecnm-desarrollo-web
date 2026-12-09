@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Inyección de Dependencias (FastAPI Depends / PHP Container)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -138,4 +138,4 @@ RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 >La IA inicialmente podía no contemplar que todos los endpoints debían utilizar la misma instancia del repositorio. Para corregirlo, utilicé una función llamada get_repositorio() que entrega el repositorio mediante Depends(). También revisé que los datos incorrectos fueran rechazados con el código HTTP 422 y que las rutas mantuvieran sus respuestas 200 y 201. 
 
 ---
-**Firma digital:** [Usuario de GitHub]
+**Firma digital:** Orlando-01-hub
