@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Transacciones ACID, Aislamiento y Rollback  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -241,4 +241,4 @@ RESULTADO: 1/1 comprobaciones correctas. ¡Resultado logrado!
 > Al revisar la implementación, identifiqué que era importante controlar el caso en el que se intenta realizar un préstamo cuando ya no existen ejemplares disponibles. Para corregirlo utilicé el código HTTP 409 Conflict y agregué rollback para cancelar la operación. También utilicé una restricción CHECK en la base de datos para evitar que el stock tuviera cantidades negativas. De esta manera, los cambios se confirman solamente cuando las operaciones se realizan correctamente.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
