@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Modelado Relacional (1:1, 1:N, N:M) con ORMs  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Nombre Completo]  
-**Matrícula:** [No. de Control]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -327,4 +327,4 @@ RESULTADO: 1/1 comprobaciones correctas. ¡Resultado logrado!
 > La IA no contempló inicialmente qué respuesta debía devolver cuando se intentaba registrar un libro con un autor que no existía. Lo corregí agregando una validación para comprobar que el autor estuviera registrado antes de guardar el libro. Si no existe, la API devuelve un código 404 Not Found. También utilicé llaves foráneas para mantener la relación entre autores y libros y evitar registros sin una relación válida.
 
 ---
-**Firma digital:** [amanda1serrato]
+**Firma digital:** Orlando-01-hub
