@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Operaciones CRUD Transaccionales y Async Sessions  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -270,4 +270,4 @@ RESULTADO: 1/1 comprobaciones correctas. ¡Resultado logrado!
 > La IA inicialmente presentó problemas al ejecutar las operaciones, ya que el servidor devolvía errores HTTP 500. Tuve que revisar la configuración de la conexión asíncrona y la creación de las tablas. También comprobé que al consultar un libro inexistente se devolviera un error 404 y que al eliminarlo se utilizara el código 204. Con estas revisiones busqué que las respuestas fueran correctas y que no se mostraran errores internos del servidor.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
