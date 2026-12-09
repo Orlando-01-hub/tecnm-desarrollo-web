@@ -1,6 +1,6 @@
 # Decisiones del proyecto
 
-**Equipo:** Amanda Serrato y [Nombre 2]  
+**Equipo:** Amanda Serrato, Orlando Tec Ciau y Eunice Esmeralda Uitzil Tuz  
 **Dominio:** Tablero → Tarea
 
 > Una página por hito. No es un diario: es el registro de las decisiones que explican **por qué** el proyecto es como es.

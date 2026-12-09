@@ -15,9 +15,10 @@
 | Integrante | Rol principal | Rol secundario | Correo / Teams |
 | :--- | :--- | :--- | :--- |
 | Amanda Serrato | Backend y datos | Pruebas / documentación | [pendiente] |
-| [Nombre 2] | Frontend y calidad | Backend / integración | [pendiente] |
+| Orlando Tec Ciau | Frontend y calidad | Backend / integración | [pendiente] |
+| Eunice Esmeralda Uitzil Tuz | Pruebas y documentación | Frontend / integración | [pendiente] |
 
-**Regla:** ambos deben poder explicar todo el proyecto. El rol secundario existe para evitar dependencias de una sola persona.
+**Regla:** todos deben poder explicar todo el proyecto. El rol secundario existe para evitar dependencias de una sola persona.
 
 ## 2. Comunicación
 
@@ -49,10 +50,10 @@ Un cambio está terminado cuando:
 
 | Hito | Responsable A | Responsable B | Apoyo mutuo |
 | :--- | :--- | :--- | :--- |
-| 1. Mock API | Amanda: contrato, DTOs y pruebas | [Nombre 2]: revisión de contrato | Ambos prueban en Swagger |
-| 2. Auth y capas | Amanda: JWT, capas y RBAC | [Nombre 2]: suite de 10 pruebas | Revisión cruzada de código |
-| 3. Persistencia y OWASP | Amanda: ORM y migración | [Nombre 2]: CORS, errores y suite de 12 | Pruebas de seguridad juntos |
-| 4. SPA y demo | [Nombre 2]: SPA | Amanda: Dockerfile y datos de ejemplo | Ensayo de la demo juntos |
+| 1. Mock API | Amanda: contrato, DTOs y pruebas | Orlando: revisión de contrato | Ambos prueban en Swagger |
+| 2. Auth y capas | Amanda: JWT, capas y RBAC | Orlando: suite de 10 pruebas | Revisión cruzada de código |
+| 3. Persistencia y OWASP | Amanda: ORM y migración | Orlando: CORS, errores y suite de 12 | Pruebas de seguridad juntos |
+| 4. SPA y demo | Orlando: SPA | Amanda: Dockerfile y datos de ejemplo | Ensayo de la demo juntos |
 
 Cada persona debe tener al menos **un commit significativo por hito**, aunque el reparto no sea 50/50.
 
@@ -61,19 +62,19 @@ Cada persona debe tener al menos **un commit significativo por hito**, aunque el
 1. Hablar directamente y documentar el acuerdo en el canal.
 2. Si no se resuelve en 48 horas, avisar al docente antes del checkpoint.
 3. El docente puede pedir una reunión, ajustar roles o aplicar un factor individual.
-4. El abandono de un integrante no debe impedir que el otro termine el proyecto.
+4. El abandono de un integrante no debe impedir que los demás terminen el proyecto.
 
 ## 7. Evaluación de pares
 
 Se completa en el Hito 2 y en el Hito 4. Escala de 1 a 5:
 
-| Criterio | Amanda Serrato | [Nombre 2] |
-| :--- | :---: | :---: |
-| Cumplió sus tareas a tiempo | [ ] | [ ] |
-| Comunicación y disponibilidad | [ ] | [ ] |
-| Calidad del trabajo | [ ] | [ ] |
-| Comprensión del proyecto completo | [ ] | [ ] |
-| Apoyo al compañero | [ ] | [ ] |
+| Criterio | Amanda Serrato | Orlando Tec Ciau | Eunice Esmeralda Uitzil Tuz |
+| :--- | :---: | :---: | :---: |
+| Cumplió sus tareas a tiempo | [ ] | [ ] | [ ] |
+| Comunicación y disponibilidad | [ ] | [ ] | [ ] |
+| Calidad del trabajo | [ ] | [ ] | [ ] |
+| Comprensión del proyecto completo | [ ] | [ ] | [ ] |
+| Apoyo al compañero | [ ] | [ ] | [ ] |
 
 **Comentario confidencial:** [opcional]
 
@@ -86,4 +87,4 @@ La evaluación de pares es insumo para el factor individual; no se publica.
 - [x] Aceptamos la política de IA y autoría.
 - [x] Aceptamos el proceso de conflictos y la evaluación individual.
 
-**Firmas:** Amanda Serrato · [Nombre 2]
+**Firmas:** Amanda Serrato · Orlando Tec Ciau · Eunice Esmeralda Uitzil Tuz

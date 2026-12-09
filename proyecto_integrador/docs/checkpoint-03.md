@@ -1,6 +1,6 @@
 # Checkpoint del Proyecto Integrador
 
-**Equipo:** Amanda Serrato y [Nombre 2]  
+**Equipo:** Amanda Serrato, Orlando Tec Ciau y Eunice Esmeralda Uitzil Tuz  
 **Dominio:** Tablero → Tarea  
 **Checkpoint:** 03  
 **Hito en curso:** 3 (cerrado) → ensayo del Hito 4  
@@ -42,7 +42,7 @@
 
 ¿Qué no puedes resolver solo? ¿Qué necesitas del docente o de tu compañero?
 
-- Confirmar el nombre completo del segundo integrante (docs con `[Nombre 2]` pendiente).
+- ~~Confirmar el nombre completo del segundo integrante~~ — resuelto: Orlando Tec Ciau y Eunice Esmeralda Uitzil Tuz (docs actualizados).
 - Sin otros bloqueos técnicos.
 
 ## 4. Demo de 3 minutos
@@ -78,7 +78,7 @@ Salida completa: `docs/evidencias/pytest-hito3.txt` · En vivo: `docs/evidencias
 - [x] El siguiente paso tiene responsable y fecha.
 - [x] El repositorio está actualizado y el tag/commit es accesible.
 
-**Firmas:** Amanda Serrato · [Nombre 2]
+**Firmas:** Amanda Serrato · Orlando Tec Ciau · Eunice Esmeralda Uitzil Tuz
 
 ---
 

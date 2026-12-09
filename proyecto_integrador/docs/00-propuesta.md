@@ -1,7 +1,7 @@
 # Propuesta del Proyecto Integrador
 
 **Curso:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Equipo:** Amanda Serrato y [Nombre 2]  
+**Equipo:** Amanda Serrato, Orlando Tec Ciau y Eunice Esmeralda Uitzil Tuz  
 **Dominio elegido:** Tablero → Tarea  
 **Repositorio:** https://github.com/Amanda1Serrato/tecnm-desarrollo-web  
 **Fecha:** 03/12/2026
@@ -102,19 +102,20 @@ Máximo 10. Marca con `*` los que existen desde el Hito 1.
 | :--- | :--- | :--- |
 | 1 | Mock API en memoria, OpenAPI, validación y 8 pruebas | Amanda Serrato (backend) |
 | 2 | Capas router/servicio/repositorio, registro/login, JWT y RBAC | Amanda Serrato (backend) |
-| 3 | SQLite + SQLAlchemy + Alembic, transacciones, CORS y 12 pruebas | [Nombre 2] (calidad) |
-| 4 | SPA de una página, Dockerfile, variables de entorno y demo | [Nombre 2] (frontend) |
+| 3 | SQLite + SQLAlchemy + Alembic, transacciones, CORS y 12 pruebas | Orlando Tec Ciau (calidad) |
+| 4 | SPA de una página, Dockerfile, variables de entorno y demo | Orlando Tec Ciau (frontend) |
 
 ## 8. Roles y compromiso
 
 | Integrante | Rol principal | Horas estimadas por semana | Commits por hito |
 | :--- | :--- | :---: | :---: |
 | Amanda Serrato | Backend y datos | 4 | ≥ 1 |
-| [Nombre 2] | Frontend y calidad | 4 | ≥ 1 |
+| Orlando Tec Ciau | Frontend y calidad | 4 | ≥ 1 |
+| Eunice Esmeralda Uitzil Tuz | Pruebas y documentación | 4 | ≥ 1 |
 
-- [x] Ambos leyeron la guía oficial.
-- [x] Ambos aceptan el alcance y las reglas.
-- [x] Ambos se comprometen a tener al menos un commit por hito.
+- [x] Todos leyeron la guía oficial.
+- [x] Todos aceptan el alcance y las reglas.
+- [x] Todos se comprometen a tener al menos un commit por hito.
 
 ## 9. Declaración de alcance
 
@@ -126,4 +127,4 @@ Confirmamos que el proyecto:
 - [x] Usa el stack permitido.
 - [x] No copia el dominio ni el código de los laboratorios.
 
-**Firmas:** Amanda Serrato · [Nombre 2]
+**Firmas:** Amanda Serrato · Orlando Tec Ciau · Eunice Esmeralda Uitzil Tuz

@@ -1,6 +1,6 @@
 # Checkpoint del Proyecto Integrador
 
-**Equipo:** Amanda Serrato y [Nombre 2]  
+**Equipo:** Amanda Serrato, Orlando Tec Ciau y Eunice Esmeralda Uitzil Tuz  
 **Dominio:** Tablero → Tarea  
 **Checkpoint:** 01  
 **Hito en curso:** 1  
@@ -81,7 +81,7 @@ Salida completa: `docs/evidencias/pytest-hito1.txt`
 - [x] El siguiente paso tiene responsable y fecha.
 - [x] El repositorio está actualizado y el tag/commit es accesible.
 
-**Firmas:** Amanda Serrato · [Nombre 2]
+**Firmas:** Amanda Serrato · Orlando Tec Ciau · Eunice Esmeralda Uitzil Tuz
 
 ---
 

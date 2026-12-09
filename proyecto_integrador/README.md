@@ -1,7 +1,7 @@
 # Proyecto Integrador · Tablero → Tarea
 
 **Curso:** Desarrollo de Aplicaciones Web (DAB-2201)  
-**Equipo:** Amanda Serrato y [Nombre 2]  
+**Equipo:** Amanda Serrato, Orlando Tec Ciau y Eunice Esmeralda Uitzil Tuz  
 **Dominio elegido:** Tablero → Tarea  
 **Repositorio:** https://github.com/Amanda1Serrato/tecnm-desarrollo-web  
 **Docente:** MCC. Iván Márquez Larios (`ijmarquezl`)
@@ -187,7 +187,8 @@ docker run --rm -p 8000:8000 --env-file .env proyecto
 | Integrante | Rol principal | Commits | Contacto |
 | --- | --- | --- | --- |
 | Amanda Serrato | Backend y datos | [ ] | [ ] |
-| [Nombre 2] | Frontend y calidad | [ ] | [ ] |
+| Orlando Tec Ciau | Frontend y calidad | [ ] | [ ] |
+| Eunice Esmeralda Uitzil Tuz | Pruebas y documentación | [ ] | [ ] |
 
 Acuerdo de equipo: [`docs/equipo.md`](docs/equipo.md).
 
