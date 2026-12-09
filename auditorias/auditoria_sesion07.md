@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Especificación OpenAPI (Swagger) y ReDoc  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -117,4 +117,4 @@ RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 > 
 
 ---
-**Firma digital:** [Amanda1serrato]
+**Firma digital:** Orlando-01-hub
