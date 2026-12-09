@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Arquitectura en Capas: Router, Servicio y Capa de Datos  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -83,4 +83,4 @@ RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 > La IA inicialmente podía dejar mezcladas algunas responsabilidades entre las capas. Para corregirlo, organicé el código separando el router, el servicio y el repositorio. También revisé que los datos inválidos fueran rechazados con el código HTTP 422 y que las respuestas de creación y consulta mantuvieran los códigos 201 y 200. De esta manera, la API quedó mejor organizada y fue más fácil de comprobar.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
