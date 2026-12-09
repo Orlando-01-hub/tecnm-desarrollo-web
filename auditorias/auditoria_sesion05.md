@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Pydantic v2 / DTOs en PHP y Tipado Estático  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -102,4 +102,4 @@ RESULTADO: 5/5 casos correctos. ¡Resultado logrado!
 > La primera versión no rechazaba los campos adicionales ni asignaba correctamente el primer ID. Lo corregí utilizando ConfigDict(extra="forbid") y len(libros) + 1 para generar los identificadores desde el número uno.
 
 ---
-**Firma digital:** [Usuario de GitHub]
+**Firma digital:** Orlando-01-hub
