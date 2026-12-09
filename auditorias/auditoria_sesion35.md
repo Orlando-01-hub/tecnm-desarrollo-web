@@ -71,7 +71,25 @@ completo de index.html y app.js.
 - Aprendí que el estado debe ser la fuente de verdad y que el DOM debe representar ese estado.
 - La verificación revisa que existan el estado, la función de renderizado, la creación o inserción de elementos, los eventos y el selector de la lista. Si alguna comprobación falla, debo revisar esos elementos antes de volver a ejecutarla.
 
-## 6. Evidencia
+## 6. Preguntas de reflexión
+
+**¿Qué resultado te costó más alcanzar y por qué?**
+
+Lo que más me costó fue conseguir que la eliminación de un libro actualizara correctamente la lista sin recargar la página, porque tuve que mantener sincronizados el arreglo que funciona como estado y los elementos del DOM.
+
+**¿Qué decisión de diseño tomaste que no estaba escrita en el contrato?**
+
+Decidí utilizar delegación de eventos en el contenedor `#lista`. De esta manera, un solo `addEventListener` puede atender los clics de los botones creados dinámicamente, sin asignar un evento individual a cada botón.
+
+**¿Qué error detectó la verificación que tú no habías previsto?**
+
+La verificación me permitió comprobar que no bastaba con escribir la lógica para eliminar libros: también era necesario que el HTML cargara correctamente `app.js` y que el código incluyera los elementos y métodos solicitados, como el selector `#lista`, el estado, `render()` y los eventos. Revisé estos puntos para asegurar que la estructura cumpliera los criterios de aceptación.
+
+## 7. Comentario final — Finalizado_sesion35
+
+Finalicé la Sesión 35 trabajando con el renderizado dinámico del DOM y el estado del cliente. Implementé una lista de libros que se genera desde un arreglo de JavaScript y permite eliminar elementos mediante eventos, actualizando la interfaz sin recargar la página. Aprendí que el estado debe mantenerse como fuente de información y que la función `render()` permite reflejar sus cambios en la pantalla. Esta actividad reforzó mis conocimientos de JavaScript y manipulación del DOM.
+
+## 8. Evidencia
 
 - **Commit:** Se agregará al confirmar esta bitácora en el repositorio.
 - **Cuaderno ejecutado en mi fork:** [sesion35_laboratorio.ipynb](https://github.com/Orlando-01-hub/tecnm-desarrollo-web/blob/main/auditorias/sesion35_laboratorio.ipynb)
@@ -79,5 +97,7 @@ completo de index.html y app.js.
 - **Presentación:** https://ijmarquezl.github.io/tecnm-desarrollo-web/presentaciones/sesion35.html
 
 ---
+
+**Estado de la actividad:** Código integrado en el cuaderno; falta confirmar la ejecución de la verificación y guardar la evidencia real de 2/2.  
 
 **Firma digital:** Orlando-01-hub
