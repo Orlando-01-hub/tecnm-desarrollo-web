@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Hito 3: API Persistente con ORM, Migraciones y Blindaje OWASP  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -184,4 +184,4 @@ RESULTADO: 2/2 comprobaciones correctas. ¡Resultado logrado!
 > La IA no contempló completamente el manejo de errores cuando ocurría un problema al guardar información en la base de datos, lo que podía provocar un error HTTP 500. Lo corregí agregando validaciones, manejo de excepciones y transacciones con commit y rollback para evitar que se guardaran datos incompletos. También reforcé la seguridad utilizando consultas parametrizadas para prevenir ataques de SQL Injection.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
