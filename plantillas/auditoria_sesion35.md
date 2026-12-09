@@ -103,4 +103,3 @@ Finalicé la Sesión 35 con la implementación de una lista reactiva utilizando 
 
 **Firma digital:** Orlando-01-hub
 
-**Comentario de cierre:** `Finalizado_sesion35`
