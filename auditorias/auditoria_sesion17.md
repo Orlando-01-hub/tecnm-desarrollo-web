@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Control de Acceso Basado en Roles (RBAC)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -205,4 +205,4 @@ RESULTADO: 6/6 casos correctos. ¡Resultado logrado!
 > El problema que encontré fue que inicialmente el código utilizaba un formulario para iniciar sesión, pero el verificador esperaba recibir los datos en formato JSON. También tuve que corregir la validación para que un usuario sin token recibiera 401 y uno autenticado sin permisos recibiera 403. Ajusté el código para cumplir con esos requisitos y diferenciar correctamente la autenticación de la autorización.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
