@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Rate Limiting, Throttling y Prevención de Abuso  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -159,4 +159,4 @@ RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 > Un detalle que tuve que revisar fue que la respuesta 429 debía incluir el encabezado Retry-After, porque no era suficiente con indicar que se había superado el límite. También cuidé que cada dirección IP tuviera su propio contador para evitar afectar a otros usuarios. Con estos cambios se logró controlar la cantidad de peticiones y evitar que un solo cliente pudiera saturar la API.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
