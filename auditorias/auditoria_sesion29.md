@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Protección Anti-CSRF y Cookies HttpOnly / SameSite  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -156,4 +156,4 @@ RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 > Una omisión habitual al diseñar endpoints con token anti-CSRF es devolver 400 Bad Request o 422 Unprocessable Entity cuando falta o falla el encabezado X-CSRF-Token, o comparar tokens con == en lugar de una comparación en tiempo constante. Se corrigió validando explícitamente la ausencia o discrepancia del token con secrets.compare_digest para responder siempre con 403 Forbidden, manteniendo 204 No Content (sin cuerpo) en el cierre de sesión exitoso y eliminando tanto la entrada de sesión como la cookie session.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
