@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Hashing Seguro de Contraseñas (Bcrypt / Argon2)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -155,4 +155,4 @@ RESULTADO: 3/3 casos correctos. ¡Resultado logrado!
 > Un detalle que tuve que revisar fue que las contraseñas no se mostraran en las respuestas de la API y que el sistema no guardara la contraseña original. También comprobé que se utilizara bcrypt para verificar las contraseñas y no una comparación directa de hashes.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
