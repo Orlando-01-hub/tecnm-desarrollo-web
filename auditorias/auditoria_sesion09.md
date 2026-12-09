@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Middleware Web, Intercepción y Logging de Transacciones  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -124,4 +124,4 @@ RESULTADO: 3/3 casos correctos. ¡Resultado logrado!
 > En esta actividad implementé un middleware HTTP en FastAPI dentro de app.py para medir el tiempo de respuesta de cada petición (X-Process-Time) y manejar un identificador de trazabilidad (X-Request-ID).
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
