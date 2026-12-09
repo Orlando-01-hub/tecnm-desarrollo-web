@@ -3,7 +3,7 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
 **Estudiante:** Orlando Tec Ciau  
-**Matrícula:** 23531101  
+**Matrícula:** [23531101]  
 **Track:** Python/FastAPI  
 **Fecha:** 08/12/2026
 
