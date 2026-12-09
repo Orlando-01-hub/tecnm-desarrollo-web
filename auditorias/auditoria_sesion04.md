@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Anatomía RESTful, URIs Nombres y Recursos  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -151,4 +151,4 @@ def listar_libros():
 > en la IA se omitieron pasos cuando se solicitaba un autor que no existía  
 
 ---
-**Firma digital:** [Amanda1serrato]
+**Firma digital:** Orlando-01-hub
