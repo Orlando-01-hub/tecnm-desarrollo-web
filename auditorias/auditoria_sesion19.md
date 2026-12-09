@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Sanitización de Entradas, Prevención de XSS e Inyecciones  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmoma]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -119,4 +119,4 @@ RESULTADO: 3/3 casos correctos. ¡Resultado logrado!
 > La IA inicialmente no consideró completamente la protección contra ataques XSS.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
