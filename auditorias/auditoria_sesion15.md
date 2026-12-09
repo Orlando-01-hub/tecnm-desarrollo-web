@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Autenticación Stateless con JSON Web Tokens (JWT)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -207,4 +207,4 @@ RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 > Un detalle que tuve que revisar fue que los tokens alterados no provocaran un error interno del servidor. Para solucionarlo, agregué un manejo de errores que permite responder con HTTP 401 cuando la firma no es válida o el token está vencido. También comprobé que el sistema rechazara las peticiones cuando no se enviaba el encabezado Authorization o cuando el formato Bearer era incorrecto.
 
 ---
-**Firma digital:** [Usuario de GitHub]
+**Firma digital:** Orlando-01-hub
