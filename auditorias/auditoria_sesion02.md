@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Gestión en GitHub Web y Métodos HTTP (GET, POST, PUT, DELETE)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -143,4 +143,4 @@ RESULTADO: 8/8 casos correctos. ¡Resultado logrado!
 > El error más importante que revisé fue la diferencia entre los códigos 404 y 405. Lo corregí utilizando 404 cuando un libro no existe y dejando que FastAPI responda 405 cuando se utiliza un método no permitido, como PATCH. También comprobé que cada operación devolviera el código HTTP correspondiente.
 
 ---
-**Firma digital:** [Amanda]
+**Firma digital:** Orlando-01-hub
