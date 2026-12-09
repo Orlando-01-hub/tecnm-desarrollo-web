@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Validación Estricta, Constraints y Params Query/Body  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -88,4 +88,4 @@ RESULTADO: 6/6 casos correctos. ¡Resultado logrado!
 > La IA podía omitir el código HTTP 422 al recibir datos inválidos. Lo corregí usando Field y Query para validar la longitud del título, el rango del año, el precio positivo y el límite de paginación, evitando que se acepten datos incorrectos.
 
 ---
-**Firma digital:** [Amanda1serrato]
+**Firma digital:** Orlando-01-hub
