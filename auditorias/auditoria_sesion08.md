@@ -2,7 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Respuestas SemÃ¡nticas y Excepciones HTTP Personalizadas  
 **Docente Titular:** MCC. IvÃ¡n MÃ¡rquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **MatrÃ­cula:** [23531056]  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
@@ -120,7 +121,7 @@ async def crear_libro(libro: Libro):
 > La IA debÃ­a cuidar que los errores no mostraran informaciÃ³n interna del sistema. Lo corregÃ­ utilizando manejadores personalizados para los errores 404 y 422, mostrando mensajes claros y evitando revelar detalles del cÃ³digo.
 
 ---
-**Firma digital:** [Amanda1serrato]
+**Firma digital:** Orlando-01-hub
 
 ## 5. Salida del verificador HTTP
 
@@ -135,4 +136,4 @@ VERIFICACION DEL RESULTADO - 4 casos - app.py
 RESULTADO: 4/4 casos correctos. Resultado logrado.
 ```
 
-**Evidencia:** `auditorias/sesion08_laboratorio.ipynb`, celda 8. La firma digital sigue correspondiendo a Amanda.
+**Evidencia:** `auditorias/sesion08_laboratorio.ipynb`, celda 8. La firma digital de esta bitácora se actualiza a Orlando-01-hub.
