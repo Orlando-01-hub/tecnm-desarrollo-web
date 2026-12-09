@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Fundamentos de Persistencia: SQLite / PostgreSQL y Drivers  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -178,4 +178,4 @@ RESULTADO: 1/1 comprobaciones correctas. ¡Resultado logrado!
 > La IA no contempló inicialmente el manejo de posibles errores al conectar con la base de datos ni la validación de datos incorrectos. Para mejorar esto, revisé las consultas SQL, utilicé consultas parametrizadas para evitar insertar datos de forma insegura y agregué validaciones con Pydantic. También comprobé que la API respondiera correctamente con los códigos HTTP 200 y 201, evitando errores durante las pruebas.
 
 ---
-**Firma digital:** [amanda1Serrato]
+**Firma digital:** Orlando-01-hub
