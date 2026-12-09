@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Hito 1: Mock API RESTful con OpenAPI y Validation Harness  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -174,4 +174,4 @@ RESULTADO: 9/9 casos correctos. ¡Resultado logrado!
 > La verificación me ayudó a identificar detalles que inicialmente no había considerado, como la importancia de que cada respuesta utilizara el código HTTP correcto. Al revisar los resultados pude confirmar que la validación de datos, el manejo de errores y la documentación de la API cumplían con los requisitos establecidos en el reto.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
