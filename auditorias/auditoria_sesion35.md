@@ -104,5 +104,3 @@ Finalicé la Sesión 35 con la implementación de una lista reactiva utilizando 
 **Estado:** Código integrado en el cuaderno y verificación registrada con 2/2 comprobaciones correctas. Pendiente adjuntar las capturas visuales antes y después de eliminar un libro.
 
 **Firma digital:** Orlando-01-hub
-
-**Comentario de cierre:** `Finalizado_sesion35`
