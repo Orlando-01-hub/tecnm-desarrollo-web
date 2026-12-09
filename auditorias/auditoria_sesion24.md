@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Migraciones de Base de Datos con Alembic / Phinx  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -99,4 +99,4 @@ RESULTADO: 1/1 comprobaciones correctas. ¡Resultado logrado!
 
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
