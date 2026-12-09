@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Manejo de Sesiones Stateful vs Stateless Tokens  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -158,4 +158,4 @@ RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 > Al principio, la verificación me marcó un error en la prueba de cierre de sesión, porque no estaba respondiendo correctamente con el código HTTP 204 No Content. Para solucionarlo, revisé la ruta de logout y agregué el código de respuesta 204 para asegurarme de que cumpliera con lo solicitado.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
