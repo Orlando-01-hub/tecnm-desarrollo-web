@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** OAuth2 Password Flow y Header Authorization Bearer  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -104,4 +104,4 @@ RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 > La IA inicialmente podía enfocarse solamente en comprobar si el token era correcto, pero también era necesario considerar las peticiones sin token y las que utilizaban otro tipo de autorización
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
