@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Consultas Complejas, Joins y Carga Ansiosa (Eager Loading)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -308,4 +308,4 @@ RESULTADO: 1/1 comprobaciones correctas. ¡Resultado logrado!
 > Durante la verificación encontré que las tres pruebas devolvían un error HTTP 500 en lugar de una respuesta JSON con estado 200. Esto me permitió identificar que la implementación todavía tenía problemas al consultar o devolver los datos relacionados entre autores y libros. Comprendí que no basta con utilizar Eager Loading, también es necesario revisar que las relaciones se carguen correctamente y que los datos puedan convertirse a JSON antes de responder la petición. Por eso es importante revisar las consultas, las sesiones y la serialización para evitar errores internos del servidor.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
