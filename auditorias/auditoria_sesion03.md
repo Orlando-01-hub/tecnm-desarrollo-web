@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Headers, Content-Type y Negociación de Contenido  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -144,4 +144,4 @@ RESULTADO: 4/4 casos correctos. ¡Resultado logrado!
 > La IA no había validado correctamente los formatos enviados y solicitados. Lo corregí agregando una revisión de los encabezados Content-Type y Accept, para que la API responda con 415 si recibe un formato no permitido y con 406 si se solicita uno que no acepta.
 
 ---
-**Firma digital:** [Amanda1serrato]
+**Firma digital:** Orlando-01-hub
