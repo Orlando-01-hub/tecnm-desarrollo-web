@@ -2,8 +2,8 @@
 **Materia:** Desarrollo de Aplicaciones Web (DAB-2201)  
 **Tema:** Blindaje Web: Cross-Origin Resource Sharing (CORS)  
 **Docente Titular:** MCC. Iván Márquez Larios (`ijmarquezl`)  
-**Estudiante:** [Amanda Ideth Serrato Carmona]  
-**Matrícula:** [23531056]  
+**Estudiante:** Orlando Tec Ciau  
+**Matrícula:** 23531101  
 **Track:** [ Python/FastAPI | PHP 8+ ]  
 
 ---
@@ -113,4 +113,4 @@ RESULTADO: 1/1 comprobaciones correctas. ¡Resultado logrado!
 > La IA omitió considerar algunos códigos de estado HTTP importantes y ciertos aspectos de seguridad. Lo corregí agregando validaciones para evitar errores y utilizando respuestas adecuadas, como el código 400 para solicitudes incorrectas, 401 para falta de autenticación y 403 para accesos no autorizados. También revisé que los datos se manejaran de forma segura para evitar posibles vulnerabilidades.
 
 ---
-**Firma digital:** [Amanda1Serrato]
+**Firma digital:** Orlando-01-hub
